@@ -55,8 +55,9 @@ $menuData[] = [
 	"title" => "Sirkulasi",
 	"icon" => "pe-7s-refresh-2",
 	"url" => "#",
-	"active" => ($segment1 === 'sirkulasi'),
+	"active" => ($segment1 === 'sirkulasi' || $segment1 === 'purbalingga'),
 	"subMenu" => [
+		get_menu_item("Loket Terpadu Purbalingga", "purbalingga?tab=peminjaman", ($segment1 === 'purbalingga')),
 		get_menu_item("Peminjaman", "sirkulasi/peminjaman", in_array($segment2, ['peminjaman'])),
 		get_menu_item("Pengembalian", "sirkulasi/pengembalian", in_array($segment2, ['pengembalian'])),
 		get_menu_item("Perpanjangan", "sirkulasi/perpanjangan", in_array($segment2, ['perpanjangan'])),

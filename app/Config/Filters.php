@@ -83,7 +83,8 @@ class Filters extends BaseConfig
                     'katalog/view_decrypted_article/*',        // viewer PDF artikel (dipakai juga oleh panel admin)
                     'katalog/get_decrypted_content_article/*', // stream konten PDF artikel yang sudah didekripsi
                     'profil',
-                    'perpustakaan-keliling*'
+                    'perpustakaan-keliling*',
+                    'purbalingga*'
 
                 ]
             ],
@@ -137,6 +138,7 @@ class Filters extends BaseConfig
                     'katalog/get_decrypted_content_article/*',
                     'profil',
                     'perpustakaan-keliling*',
+                    'purbalingga*',
                 ]
             ],
         ],

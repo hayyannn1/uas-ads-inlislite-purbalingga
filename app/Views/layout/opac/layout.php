@@ -409,6 +409,10 @@ $pageDescription = isset($meta_description)
                            href="<?= base_url('opac') ?>"<?= in_array($currentNavPath, ['opac', 'opac/index'], true) ? ' aria-current="page"' : '' ?>>OPAC</a>
                     </li>
                     <li class="nav-item">
+                        <a class="nav-link<?= str_starts_with($currentNavPath, 'purbalingga') ? ' active' : '' ?>"
+                           href="<?= base_url('purbalingga') ?>">Layanan Terpadu</a>
+                    </li>
+                    <li class="nav-item">
                         <a class="nav-link<?= str_starts_with($currentNavPath, 'profil') ? ' active' : '' ?>"
                            href="<?= base_url('profil') ?>"<?= str_starts_with($currentNavPath, 'profil') ? ' aria-current="page"' : '' ?>>Profil</a>
                     </li>
